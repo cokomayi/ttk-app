@@ -3,12 +3,13 @@
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Mevzuat: 6331 sayılı İş Sağlığı ve Güvenliği Kanunu eklendi (52 madde, 19 dipnot)",
-    "Mevzuat: '25/A' gibi bölü işaretli madde numaralarına doğrudan atlanabilir",
-    "Mevzuat listesine Kanun Hükmünde Kararnameler ve Kurum içi başlıkları hazırlandı"
+    "Mevzuat: 6331 sayılı İş Sağlığı ve Güvenliği Kanunu eklendi",
+    "Mevzuat: 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu eklendi (kısım ve bölümleriyle)",
+    "Mevzuat: her kanunun üstünde kendi konularına göre hızlı arama düğmeleri",
+    "Mevzuat: '25/A' gibi bölü işaretli maddelere doğrudan atlanabilir"
   ],
-  "sha256": "bbd8951961add17c9cbcab715e1c1557a716af31d3185897e849014327961f8a",
-  "size": 2717292,
+  "sha256": "6364fa683d4ce7c5f36b89ecce6e4ecbfd3a3f3aefb7aec33c06077c73885bcb",
+  "size": 2976884,
   "urls": [
     "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.4.2.pak",
     "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.4.2.pak"
