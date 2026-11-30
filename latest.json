@@ -1,18 +1,18 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Mevzuat: 7 yeni metin eklendi — 6331 İSG, 5510 Sosyal Sigortalar, 6356 Sendikalar ve TİS, 7036 İş Mahkemeleri Kanunu; 399 sayılı KHK; Resmî Yazışma ve Yıllık Ücretli İzin yönetmelikleri",
-    "Mevzuat: liste Kanunlar / Kanun Hükmünde Kararnameler / Yönetmelikler diye gruplu; her mevzuatın kendi hızlı konu düğmeleri var",
-    "Mevzuat: Resmî Yazışma Yönetmeliğinde konu düğmeleri doğrudan ilgili maddeye gider (Sayı, Konu, İlgi, Ek, Dağıtım…)",
-    "Mevzuat: '25/A', 'geçici 79' gibi numaralara ve '11 ila 16' gibi toplu maddelere doğrudan atlanabilir"
+    "Mevzuat: 657 sayılı Devlet Memurları Kanunu eklendi (kısım/bölümleriyle 419 kayıt, 365 dipnot)",
+    "Mevzuat: 657'nin ekli cetvelleri (I–IV, ek gösterge ve makam tazminatı) ayrı kayıtlar olarak; işlenemeyen kanun ve KHK hükümleri ayrı başlıkta",
+    "Mevzuat: 657 md. 43'teki aylık gösterge tablosu (derece × kademe) gerçek tablo olarak gösteriliyor",
+    "Mevzuat: 'ek geçici 12' ve '4/b' gibi numaralarla doğrudan atlanabilir"
   ],
-  "sha256": "b3cc921cdff93d8d43b5c0e47c0727399002c18cd5c7d825f1990a138a0540b9",
-  "size": 3080248,
+  "sha256": "bdc0e94f5d3e0ef0e1fd340cb2f0da4e057b9a343a3ec31d886be98690e0ea0d",
+  "size": 3279974,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.4.2.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.4.2.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.4.3.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.4.3.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
