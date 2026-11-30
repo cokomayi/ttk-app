@@ -1,16 +1,19 @@
 {
-  "version": "1.4.5",
+  "version": "1.5.0",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Mevzuat: 4982 sayılı Bilgi Edinme Hakkı Kanunu eklendi (33 madde)",
-    "Mevzuat: 4982'de konu düğmeleri doğrudan ilgili maddeye gider (başvuru, süreler, itiraz, kurul…)"
+    "Menü artık altta, Mac'teki gibi: üzerine gelince simgeler büyür; TV ve Radyo'da gizlenir, fare en alta gelince çıkar. Ayarlar ▸ Tema rengi ▸ Menü'den sola alınabilir",
+    "Yeni sekme: Dolaplar — dolap no, isim ya da sicille arama; boş dolaplar; ekle, düzenle, boşalt, sil; Excel'den yapıştır ve Excel'e kaydet",
+    "Personel listesinde kişinin dolap numarası görünür; tıklayınca Dolaplar'da açılır",
+    "Dolap listesi bilgisayara 1.5.0 kurulumuyla gelir (kişisel veri olduğu için internetten indirilmez)",
+    "Başlıklardaki eski bir kural yüzünden alt yazılar ve düğmeler gereksiz yere daralıyordu; düzeltildi"
   ],
-  "sha256": "6f12a2c3f963edeb0a89636d847e6e6e746ac12edd30013733c242981012bc6b",
-  "size": 3288765,
+  "sha256": "2ef50fc5903618c6fe7b7004cb0d1b0094340605f0de79ec305ef8b3204a4068",
+  "size": 3299994,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.4.5.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.4.5.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.5.0.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.5.0.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
