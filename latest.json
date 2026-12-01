@@ -1,15 +1,16 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Mevzuat'ta 'En üste' düğmesi: bir kanunda aşağı inince sağ altta çıkar, tıklayınca metin ve içindekiler başa döner (klavyede Home tuşu da aynı işi yapar)"
+    "Yeni sekme: Malzeme Listesi — 2026 Satın Alma Programı'ndaki 3.813 malzeme (80 grup); etinorm kodu ya da adıyla arama, gruba göre süzme, 2025 program miktarları",
+    "Malzemelere 2026 ihtiyaç miktarı yazınca 'İhtiyaç listem'e eklenir; açıklama yazılabilir, liste Excel'e kaydedilir ya da panoya kopyalanır (yalnızca bu bilgisayarda tutulur)"
   ],
-  "sha256": "6cf9ef936fcaccd28a4ec3ec2b678afd8a996636ad58eb387fd466e9abaaf40f",
-  "size": 3412545,
+  "sha256": "10f138f610d076a2df40abba66eb80a8e048d1ede6f94e5e264826bd54ac60c2",
+  "size": 3527757,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.5.5.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.5.5.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.5.6.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.5.6.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
