@@ -1,20 +1,16 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Menü artık altta, Mac'teki gibi: üzerine gelince simgeler büyür; TV ve Radyo'da gizlenir, fare en alta gelince çıkar. Ayarlar ▸ Tema rengi ▸ Menü'den sola alınabilir",
-    "Yeni sekme: Dolaplar — dolap no, isim ya da sicille arama; boş dolaplar; ekle, düzenle, boşalt, sil; Excel'den yapıştır ve Excel'e kaydet",
-    "Personel listesinde kişinin dolap numarası görünür; tıklayınca Dolaplar'da açılır",
-    "Dolap listesi bilgisayara 1.5.0 kurulumuyla gelir (kişisel veri olduğu için internetten indirilmez)",
-    "Mevzuat'a TTK 31. Dönem Toplu İş Sözleşmesi eklendi: 82 madde, geçici maddeler ve 8 ek (yönergeler, ünvan ve terfi tabloları, ücret skalaları); kart/PDKS, geç kalma, cezalar, itiraz, disiplin kurulu, izinler ve sosyal ödemeler için hızlı düğmeler",
-    "Başlıklardaki eski bir kural yüzünden alt yazılar ve düğmeler gereksiz yere daralıyordu; düzeltildi"
+    "Mevzuat'ta kanundan listeye dönme düğmesi büyüdü: üstte 'Mevzuat listesi' yazan belirgin bir düğme",
+    "Alttaki menüden Mevzuat'a basınca, bir kanunun içindeyken bile Mevzuat listesine dönülür; kanunu yeniden açınca kaldığın yerden devam eder"
   ],
-  "sha256": "6c0df9196ed7f2917171e4c2ee3683bd5077d8b9454d22d5e137e5f90421df4a",
-  "size": 3389386,
+  "sha256": "813e960e75c4838f0f3416c9a305e81faa7e5c2d7bb12537fb7bfd1f4b1ddbf7",
+  "size": 3389573,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.5.1.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.5.1.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.5.2.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.5.2.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
