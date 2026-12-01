@@ -7,10 +7,11 @@
     "Yeni sekme: Dolaplar — dolap no, isim ya da sicille arama; boş dolaplar; ekle, düzenle, boşalt, sil; Excel'den yapıştır ve Excel'e kaydet",
     "Personel listesinde kişinin dolap numarası görünür; tıklayınca Dolaplar'da açılır",
     "Dolap listesi bilgisayara 1.5.0 kurulumuyla gelir (kişisel veri olduğu için internetten indirilmez)",
+    "Mevzuat'a TTK 31. Dönem Toplu İş Sözleşmesi eklendi: 82 madde, geçici maddeler ve 8 ek (yönergeler, ünvan ve terfi tabloları, ücret skalaları); kart/PDKS, geç kalma, cezalar, itiraz, disiplin kurulu, izinler ve sosyal ödemeler için hızlı düğmeler",
     "Başlıklardaki eski bir kural yüzünden alt yazılar ve düğmeler gereksiz yere daralıyordu; düzeltildi"
   ],
-  "sha256": "2ef50fc5903618c6fe7b7004cb0d1b0094340605f0de79ec305ef8b3204a4068",
-  "size": 3299994,
+  "sha256": "27398b58356d81241d79fafda53b8e348c4b115feb65a3e5f210269953775a86",
+  "size": 3389386,
   "urls": [
     "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.5.0.pak",
     "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.5.0.pak"
