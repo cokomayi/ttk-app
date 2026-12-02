@@ -4,10 +4,11 @@
   "date": "2026-11-30",
   "notes": [
     "TV kanal listesi yenilendi: kart satırlar, Canlı / Yayın yok / İzleniyor etiketleri, kalite rozeti, katlanabilir 'Yayın yok' grubu, iki satıra sığan kategoriler",
-    "Radyo listesi kart görünümüne geçti: FM frekans rozeti, internet radyoları ayrı başlıkta, çalan radyoda 'Çalıyor' etiketi"
+    "Radyo listesi kart görünümüne geçti: FM frekans rozeti, internet radyoları ayrı başlıkta, çalan radyoda 'Çalıyor' etiketi",
+    "Mevzuat: madde metinleri daha büyük, A− / A+ ile yazı boyutu ayarlanabiliyor; sol içindekiler numara rozetli ve bölüm başlıkları üstte sabit"
   ],
-  "sha256": "391f5fa058fb7633d80a134d7dc79f68de4049467ff9aa35b4454e2b509a99b2",
-  "size": 3537402,
+  "sha256": "434719ffb54f0e39c0fff49016d616b57e124ed858d4005911577efeb2fe1cd2",
+  "size": 3539152,
   "urls": [
     "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.6.2.pak",
     "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.6.2.pak"
