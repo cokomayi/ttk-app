@@ -1,15 +1,16 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Birim ve görev önerileri artık kendi listemizde: yazdıkça süzülür, fare tekerleğiyle kaydırılır, ↑/↓ ve Enter ile seçilir (Windows'taki açılır listenin kaydırılamaması düzeltildi)"
+    "TV kanal listesi yenilendi: kart satırlar, Canlı / Yayın yok / İzleniyor etiketleri, kalite rozeti, katlanabilir 'Yayın yok' grubu, iki satıra sığan kategoriler",
+    "Radyo listesi kart görünümüne geçti: FM frekans rozeti, internet radyoları ayrı başlıkta, çalan radyoda 'Çalıyor' etiketi"
   ],
-  "sha256": "b1c52fa24c9e19b806ba27e7cf3dc3dcdf908000e628b2829a913d75d2e744bc",
-  "size": 3534432,
+  "sha256": "391f5fa058fb7633d80a134d7dc79f68de4049467ff9aa35b4454e2b509a99b2",
+  "size": 3537402,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.6.1.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.6.1.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.6.2.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.6.2.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
