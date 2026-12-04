@@ -1,15 +1,15 @@
 {
-  "version": "1.6.5",
+  "version": "1.6.6",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Yeni bölüm: Hesaplamalar — lojman kirası (m² × kira oranı × KDV, indirimli), yüzde ve KDV, iki tarih arası gün / iş günü, tarihe gün ekleme, ücret, yevmiye ve fazla mesai"
+    "Lojman kirası: oturana göre indirim — işçiye %45, memura %45 sonra %15 (tam kira oranından hesaplanır)"
   ],
-  "sha256": "7f58b75078d16c46b0824d02c4dad42849e3b7f7018d08f8340d1b4ba0e7ccc2",
-  "size": 3554755,
+  "sha256": "4733a6cc609d765f4ef10cb11042a806f77dbf851c9a8148498c95f99f4a4659",
+  "size": 3555367,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.6.5.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.6.5.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.6.6.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.6.6.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
