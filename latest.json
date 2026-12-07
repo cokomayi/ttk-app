@@ -1,20 +1,16 @@
 {
-  "version": "1.6.9",
+  "version": "1.7.0",
   "minShell": "1.3.5",
   "date": "2026-11-30",
   "notes": [
-    "Mevzuat: 4734 Kamu İhale Kanunu (eşik değerler tablosuyla)",
-    "Mevzuat: 3071 Dilekçe Hakkının Kullanılmasına Dair Kanun",
-    "Mevzuat: 7201 Tebligat Kanunu",
-    "Mevzuat: Maden İşyerlerinde İSG Yönetmeliği (Ek-1–Ek-4 dahil)",
-    "Mevzuat: Devlet Arşiv Hizmetleri Hakkında Yönetmelik",
-    "Mevzuat: 2026 yılı ilave tediye ödeme tarihleri (CB Kararı 11363)"
+    "Canlı arka planlar: Kış gecesi (dönen yılbaşı ağacı) ve Noel Baba sahneleri",
+    "Kar, havai fişek ve yeni yıla geri sayım; Ayarlar ▸ Arka plan'dan açılıp kapatılır"
   ],
-  "sha256": "a496f1ebfea197cb2d64ea9c0b11b596f409a722a77f83fb1f33b9668b09ffff",
-  "size": 3784393,
+  "sha256": "03aa463916593006eeacae462abc0cae87a442eb4ea059f5d9673a0ee11a1e5b",
+  "size": 3806299,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.6.9.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.6.9.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.7.0.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.7.0.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
