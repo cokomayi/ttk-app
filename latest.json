@@ -1,15 +1,17 @@
 {
-  "version": "1.7.2",
-  "minShell": "1.3.5",
-  "date": "2026-11-30",
+  "version": "1.8.0",
+  "minShell": "1.8.0",
+  "date": "2026-12-18",
   "notes": [
-    "Canlı arka plan: Zonguldak (kuyu kulesi, Kozlu, deniz feneri, Kara Elmas gemisi)"
+    "Listeleri dosyadan güncelleme: telefon rehberi (PDF), personel, lojman ve dolap listesi (Excel) ilgili ekrana sürükleyip bırakınca güncellenir",
+    "Güncelleme paketleri artık şifreli; yalnızca kurulu uygulama açabilir"
   ],
-  "sha256": "60ffbeeea04c5c227dd48683f8c1c0845c0aeed41dfc52974f6c924091ede220",
-  "size": 3818511,
+  "sha256": "aa11cff07655b25f4ce2ff737cb91f50adce82790ba54b91e1f02ba8dc991089",
+  "size": 4813555,
+  "enc": 1,
   "urls": [
-    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.7.2.pak",
-    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.7.2.pak"
+    "https://raw.githubusercontent.com/cokomayi/ttk-app/main/paketler/ttk-icerik-1.8.0.pak",
+    "https://cdn.jsdelivr.net/gh/cokomayi/ttk-app@main/paketler/ttk-icerik-1.8.0.pak"
   ],
   "page": "https://github.com/cokomayi/ttk-app"
 }
